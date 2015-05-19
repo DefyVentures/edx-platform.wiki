@@ -1,3 +1,7 @@
+[[Defy Install]]
+
+---
+
 Welcome to the edx-platform wiki!
 
 * [[Sites powered by Open edX]]
