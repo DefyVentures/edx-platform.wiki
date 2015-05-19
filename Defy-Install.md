@@ -21,3 +21,7 @@ Commands:
     $ sudo -u www-data /edx/bin/python.edxapp manage.py lms createsuperuser --settings aws
 
 Adapted from: https://github.com/edx/configuration/wiki/Single-AWS-server-installation-using-Amazon-Machine-Image
+
+# Devstack Install Instructions
+
+to come...
