@@ -24,4 +24,7 @@ Adapted from: https://github.com/edx/configuration/wiki/Single-AWS-server-instal
 
 # Devstack Install Instructions
 
-to come...
+We don't have a Vagrantfile for the DefyVentures fork of Open edX so you'll need to download the official Vagrantfile then specify the DefyVentures/edx-platform repo and branch [later in the install process](https://github.com/edx/configuration/wiki/Named-Releases#roll-your-own).
+
+* General instructions - [Installing the Open edX Developer Stack](http://edx.readthedocs.org/projects/edx-installing-configuring-and-running/en/latest/devstack/install_devstack.html)
+* Installing specific releases - [Named Releases](https://github.com/edx/configuration/wiki/Named-Releases)
