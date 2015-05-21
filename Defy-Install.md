@@ -28,3 +28,11 @@ We don't have a Vagrantfile for the DefyVentures fork of Open edX so you'll need
 
 * General instructions - [Installing the Open edX Developer Stack](http://edx.readthedocs.org/projects/edx-installing-configuring-and-running/en/latest/devstack/install_devstack.html)
 * Installing specific releases - [Named Releases](https://github.com/edx/configuration/wiki/Named-Releases)
+
+#### OAuth
+
+Edit the guest `/etc/hosts` so it can reach the lcms running on host:
+
+    learn.localhost 10.0.2.2
+
+Edit `/edx/app/edxapp/lms.auth.json` and `/edx/app/edxapp/lms.env.json` to allow third party auth with DefyVentures.
