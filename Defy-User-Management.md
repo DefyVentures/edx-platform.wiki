@@ -31,4 +31,4 @@ After that the user will be able to login with their assigned password at <http:
 
 ## Todo
 
-Set LCMS defy_admin user's password automatically in edX every time they change their password in the LCMS.  This would avoid the Admin overhead of needing to assign passwords during registration.
+Set LCMS defy_admin user's password automatically in edX every time they change their password in the LCMS.  This would avoid the Admin overhead of needing to assign passwords during registration and avoid users needing to update their passwords on both sites.
