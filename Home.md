@@ -1,6 +1,9 @@
-[[Defy Install]]
+# Defy edX
 
----
+* [[Defy Install]]
+* [[Defy User Management]]
+
+# Open edX
 
 Welcome to the edx-platform wiki!
 
