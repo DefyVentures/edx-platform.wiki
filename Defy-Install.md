@@ -33,6 +33,6 @@ We don't have a Vagrantfile for the DefyVentures fork of Open edX so you'll need
 
 Edit the guest `/etc/hosts` so it can reach the lcms running on host:
 
-    learn.localhost 10.0.2.2
+    learn.defy.org 10.0.2.2
 
 Edit `/edx/app/edxapp/lms.auth.json` and `/edx/app/edxapp/lms.env.json` to allow third party auth with DefyVentures.
