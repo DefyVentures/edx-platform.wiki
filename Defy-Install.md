@@ -24,15 +24,15 @@ Adapted from: https://github.com/edx/configuration/wiki/Single-AWS-server-instal
 
 # Devstack Install Instructions
 
-We don't have a Vagrantfile for the DefyVentures fork of Open edX so you'll need to download the official Vagrantfile then specify the DefyVentures/edx-platform repo and branch [later in the install process](https://github.com/edx/configuration/wiki/Named-Releases#roll-your-own).
+We don't have a Vagrantfile for the DefyVentures fork of Open edX so you'll need to download the official Vagrantfile then specify the birch named release branch.
 
 * General instructions - [Installing the Open edX Developer Stack](http://edx.readthedocs.org/projects/edx-installing-configuring-and-running/en/latest/devstack/install_devstack.html)
 * Installing specific releases - [Named Releases](https://github.com/edx/configuration/wiki/Named-Releases)
 
-#### OAuth
+Once vagrant is up, configure the git repo to point to `DefyVentures/edx-platform` and switch to `defy/master` branch.
 
 Edit the guest `/etc/hosts` so it can reach the lcms running on host:
 
     learn.defy.org 10.0.2.2
 
-Edit `/edx/app/edxapp/lms.auth.json` and `/edx/app/edxapp/lms.env.json` to allow third party auth with DefyVentures.
+Defy specific edX config is stored in `/edx/app/edxapp/defy.env.json`.
